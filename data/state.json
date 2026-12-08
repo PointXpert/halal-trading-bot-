@@ -498,7 +498,6 @@
       64306.0
     ],
     "NVDA": [
-      155.46,
       150.96,
       150.96,
       150.96,
@@ -547,10 +546,10 @@
       138.81,
       138.81,
       138.81,
-      138.81
+      138.81,
+      130.87
     ],
     "MSFT": [
-      506.24,
       506.24,
       508.29,
       508.29,
@@ -599,10 +598,10 @@
       450.0,
       450.0,
       450.0,
-      450.0
+      450.0,
+      458.57
     ],
     "AAPL": [
-      351.91,
       351.91,
       352.45,
       352.45,
@@ -651,10 +650,10 @@
       345.87,
       345.87,
       345.87,
-      345.87
+      345.87,
+      349.46
     ],
     "TSLA": [
-      380.11,
       380.11,
       383.72,
       383.72,
@@ -703,10 +702,10 @@
       410.65,
       410.65,
       410.65,
-      410.65
+      410.65,
+      368.12
     ],
     "AMZN": [
-      257.89,
       257.89,
       267.74,
       267.74,
@@ -755,10 +754,10 @@
       254.52,
       254.52,
       254.52,
-      254.52
+      254.52,
+      255.26
     ],
     "GOOGL": [
-      280.2,
       280.2,
       280.2,
       282.44,
@@ -807,10 +806,10 @@
       285.39,
       285.39,
       285.39,
-      285.39
+      285.39,
+      287.75
     ],
     "LLY": [
-      1431.67,
       1415.43,
       1415.55,
       1415.55,
@@ -859,10 +858,10 @@
       1424.07,
       1424.07,
       1424.07,
-      1424.07
+      1424.07,
+      1428.54
     ],
     "ASML": [
-      1406.785,
       1383.11,
       1383.11,
       1383.11,
@@ -911,10 +910,10 @@
       1323.35,
       1323.35,
       1323.35,
-      1323.35
+      1323.35,
+      1333.57
     ],
     "AMD": [
-      504.28,
       503.41,
       503.41,
       503.41,
@@ -963,10 +962,10 @@
       451.14,
       451.14,
       451.14,
-      451.14
+      451.14,
+      428.69
     ],
     "NOK": [
-      7.69,
       7.69,
       7.59,
       7.59,
@@ -1015,62 +1014,63 @@
       7.92,
       7.92,
       7.92,
-      7.92
+      7.92,
+      7.75
     ]
   },
   "signals": {
     "NVDA": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=72.4",
-      "price": 138.81
+      "reason": "Prix sous MM10, RSI=64.5",
+      "price": 130.87
     },
     "MSFT": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=28.7",
-      "price": 450.0
+      "signal": "ACHETER",
+      "reason": "Prix au-dessus MM10, RSI=37.4",
+      "price": 458.57
     },
     "AAPL": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=56.6",
-      "price": 345.87
+      "signal": "ACHETER",
+      "reason": "Prix au-dessus MM10, RSI=61.3",
+      "price": 349.46
     },
     "TSLA": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=86.2",
-      "price": 410.65
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=60.8",
+      "price": 368.12
     },
     "AMZN": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=82.1",
-      "price": 254.52
+      "reason": "Pas de signal clair, RSI=82.4",
+      "price": 255.26
     },
     "GOOGL": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=75.8",
-      "price": 285.39
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=76.7 correction probable",
+      "price": 287.75
     },
     "LLY": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=78.1",
-      "price": 1424.07
+      "reason": "Pas de signal clair, RSI=78.7",
+      "price": 1428.54
     },
     "ASML": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=74.9",
-      "price": 1323.35
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=75.7 correction probable",
+      "price": 1333.57
     },
     "AMD": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=76.4",
-      "price": 451.14
+      "reason": "Prix sous MM10, RSI=68.3",
+      "price": 428.69
     },
     "NOK": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=78.7",
-      "price": 7.92
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=73.2",
+      "price": 7.75
     }
   },
-  "last_update": "2026-12-07T14:50:57.754916+00:00",
+  "last_update": "2026-12-08T04:03:34.402024+00:00",
   "has_news_warning": true,
   "news_event": "Unemployment Rate"
 }
