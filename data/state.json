@@ -499,7 +499,6 @@
     ],
     "NVDA": [
       145.98,
-      145.98,
       125.53,
       125.53,
       125.53,
@@ -547,10 +546,10 @@
       130.87,
       129.86,
       129.86,
-      132.82
+      132.82,
+      125.57
     ],
     "MSFT": [
-      498.3,
       498.3,
       498.3,
       484.52,
@@ -599,10 +598,10 @@
       458.57,
       476.88,
       476.88,
-      457.89
+      457.89,
+      441.6
     ],
     "AAPL": [
-      349.21,
       349.21,
       349.21,
       342.56,
@@ -651,10 +650,10 @@
       349.46,
       354.05,
       354.05,
-      352.27
+      352.27,
+      341.43
     ],
     "TSLA": [
-      374.41,
       374.41,
       374.41,
       345.82,
@@ -703,10 +702,10 @@
       368.12,
       364.7,
       364.7,
-      349.02
+      349.02,
+      347.87
     ],
     "AMZN": [
-      257.37,
       257.37,
       257.37,
       246.82,
@@ -755,10 +754,10 @@
       255.26,
       259.43,
       259.43,
-      257.55
+      257.55,
+      249.89
     ],
     "GOOGL": [
-      282.44,
       272.66,
       272.66,
       272.66,
@@ -807,10 +806,10 @@
       287.75,
       284.55,
       284.55,
-      282.54
+      282.54,
+      271.98
     ],
     "LLY": [
-      1382.75,
       1382.75,
       1351.12,
       1351.12,
@@ -859,10 +858,10 @@
       1428.54,
       1424.1,
       1424.1,
-      1407.69
+      1407.69,
+      1369.98
     ],
     "ASML": [
-      1395.27,
       1395.27,
       1356.2,
       1356.2,
@@ -911,10 +910,10 @@
       1333.57,
       1329.57,
       1329.57,
-      1309.24
+      1309.24,
+      1247.01
     ],
     "AMD": [
-      530.14,
       530.14,
       489.19,
       489.19,
@@ -963,10 +962,10 @@
       428.69,
       418.96,
       418.96,
-      437.85
+      437.85,
+      407.45
     ],
     "NOK": [
-      7.59,
       7.59,
       7.5,
       7.5,
@@ -1015,62 +1014,63 @@
       7.75,
       7.84,
       7.84,
-      7.99
+      7.99,
+      7.54
     ]
   },
   "signals": {
     "NVDA": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=70.6",
-      "price": 132.82
+      "reason": "Prix sous MM10, RSI=64.1",
+      "price": 125.57
     },
     "MSFT": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=48.3",
-      "price": 457.89
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=44.8",
+      "price": 441.6
     },
     "AAPL": {
-      "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=77.9 correction probable",
-      "price": 352.27
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=64.0",
+      "price": 341.43
     },
     "TSLA": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=52.7",
-      "price": 349.02
+      "reason": "Prix sous MM10, RSI=57.3",
+      "price": 347.87
     },
     "AMZN": {
-      "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=76.2 correction probable",
-      "price": 257.55
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=69.6",
+      "price": 249.89
     },
     "GOOGL": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=80.0",
-      "price": 282.54
+      "reason": "Prix sous MM10, RSI=67.6",
+      "price": 271.98
     },
     "LLY": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=77.1",
-      "price": 1407.69
+      "reason": "Prix sous MM10, RSI=69.9",
+      "price": 1369.98
     },
     "ASML": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=76.4",
-      "price": 1309.24
+      "reason": "Prix sous MM10, RSI=63.0",
+      "price": 1247.01
     },
     "AMD": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=65.9",
-      "price": 437.85
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=57.6",
+      "price": 407.45
     },
     "NOK": {
-      "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=75.6 correction probable",
-      "price": 7.99
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=68.2",
+      "price": 7.54
     }
   },
-  "last_update": "2026-12-10T06:36:03.563732+00:00",
+  "last_update": "2026-12-10T23:49:28.064562+00:00",
   "has_news_warning": true,
   "news_event": "Unemployment Rate"
 }
