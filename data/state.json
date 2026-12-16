@@ -501,7 +501,6 @@
       125.53,
       125.53,
       125.53,
-      125.53,
       165.05,
       165.05,
       155.38,
@@ -547,10 +546,10 @@
       127.53,
       127.53,
       123.62,
-      123.62
+      123.62,
+      119.22
     ],
     "MSFT": [
-      484.52,
       484.52,
       484.52,
       484.52,
@@ -599,10 +598,10 @@
       439.91,
       439.91,
       428.19,
-      428.19
+      428.19,
+      422.28
     ],
     "AAPL": [
-      342.56,
       342.56,
       342.56,
       342.56,
@@ -651,10 +650,10 @@
       338.65,
       338.65,
       332.67,
-      332.67
+      332.67,
+      327.68
     ],
     "TSLA": [
-      345.82,
       345.82,
       345.82,
       345.82,
@@ -703,10 +702,10 @@
       349.17,
       349.17,
       362.57,
-      362.57
+      362.57,
+      366.18
     ],
     "AMZN": [
-      246.82,
       246.82,
       246.82,
       246.82,
@@ -755,10 +754,10 @@
       252.39,
       252.39,
       253.28,
-      253.28
+      253.28,
+      250.87
     ],
     "GOOGL": [
-      265.29,
       265.29,
       265.29,
       265.29,
@@ -807,10 +806,10 @@
       268.85,
       268.85,
       266.59,
-      266.59
+      266.59,
+      262.57
     ],
     "LLY": [
-      1347.11,
       1347.11,
       1347.11,
       1347.11,
@@ -859,10 +858,10 @@
       1374.86,
       1374.86,
       1363.35,
-      1363.35
+      1363.35,
+      1347.48
     ],
     "ASML": [
-      1266.22,
       1266.22,
       1266.22,
       1266.22,
@@ -911,10 +910,10 @@
       1313.11,
       1313.11,
       1271.57,
-      1271.57
+      1271.57,
+      1271.99
     ],
     "AMD": [
-      424.39,
       424.39,
       424.39,
       424.39,
@@ -963,10 +962,10 @@
       420.28,
       420.28,
       408.5,
-      408.5
+      408.5,
+      415.79
     ],
     "NOK": [
-      6.88,
       6.88,
       6.88,
       6.88,
@@ -1015,62 +1014,63 @@
       7.47,
       7.47,
       7.49,
-      7.49
+      7.49,
+      7.45
     ]
   },
   "signals": {
     "NVDA": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=72.0",
-      "price": 123.62
+      "reason": "Prix sous MM10, RSI=67.9",
+      "price": 119.22
     },
     "MSFT": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=46.6",
-      "price": 428.19
+      "reason": "Prix sous MM10, RSI=43.8",
+      "price": 422.28
     },
     "AAPL": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=53.1",
-      "price": 332.67
+      "reason": "Prix sous MM10, RSI=47.8",
+      "price": 327.68
     },
     "TSLA": {
       "signal": "ACHETER",
-      "reason": "Prix au-dessus MM10, RSI=61.2",
-      "price": 362.57
+      "reason": "Prix au-dessus MM10, RSI=62.0",
+      "price": 366.18
     },
     "AMZN": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=78.5",
-      "price": 253.28
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=74.5",
+      "price": 250.87
     },
     "GOOGL": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=68.6",
-      "price": 266.59
+      "reason": "Prix sous MM10, RSI=64.7",
+      "price": 262.57
     },
     "LLY": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=66.8",
-      "price": 1363.35
+      "reason": "Prix sous MM10, RSI=62.1",
+      "price": 1347.48
     },
     "ASML": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=69.3",
-      "price": 1271.57
+      "reason": "Prix sous MM10, RSI=69.4",
+      "price": 1271.99
     },
     "AMD": {
-      "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=67.0",
-      "price": 408.5
+      "signal": "ATTENDRE",
+      "reason": "Pas de signal clair, RSI=68.1",
+      "price": 415.79
     },
     "NOK": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=74.7",
-      "price": 7.49
+      "reason": "Prix sous MM10, RSI=73.6",
+      "price": 7.45
     }
   },
-  "last_update": "2026-12-15T16:29:25.977872+00:00",
+  "last_update": "2026-12-16T07:53:55.326763+00:00",
   "has_news_warning": true,
   "news_event": "CPI m/m"
 }
