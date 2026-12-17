@@ -499,7 +499,6 @@
     ],
     "NVDA": [
       125.53,
-      125.53,
       165.05,
       165.05,
       155.38,
@@ -547,10 +546,10 @@
       123.62,
       123.62,
       119.22,
-      119.22
+      119.22,
+      123.28
     ],
     "MSFT": [
-      484.52,
       484.52,
       492.5,
       492.5,
@@ -599,10 +598,10 @@
       428.19,
       428.19,
       422.28,
-      422.28
+      422.28,
+      422.29
     ],
     "AAPL": [
-      342.56,
       342.56,
       349.08,
       349.08,
@@ -651,10 +650,10 @@
       332.67,
       332.67,
       327.68,
-      327.68
+      327.68,
+      326.57
     ],
     "TSLA": [
-      345.82,
       345.82,
       385.46,
       385.46,
@@ -703,10 +702,10 @@
       362.57,
       362.57,
       366.18,
-      366.18
+      366.18,
+      363.56
     ],
     "AMZN": [
-      246.82,
       246.82,
       255.39,
       255.39,
@@ -755,10 +754,10 @@
       253.28,
       253.28,
       250.87,
-      250.87
+      250.87,
+      250.29
     ],
     "GOOGL": [
-      265.29,
       265.29,
       265.29,
       282.1,
@@ -807,10 +806,10 @@
       266.59,
       266.59,
       262.57,
-      262.57
+      262.57,
+      266.0
     ],
     "LLY": [
-      1347.11,
       1347.11,
       1347.11,
       1364.6,
@@ -859,10 +858,10 @@
       1363.35,
       1363.35,
       1347.48,
-      1347.48
+      1347.48,
+      1331.11
     ],
     "ASML": [
-      1266.22,
       1266.22,
       1266.22,
       1383.78,
@@ -911,10 +910,10 @@
       1271.57,
       1271.57,
       1271.99,
-      1271.99
+      1271.99,
+      1329.46
     ],
     "AMD": [
-      424.39,
       424.39,
       424.39,
       453.46,
@@ -963,10 +962,10 @@
       408.5,
       408.5,
       415.79,
-      415.79
+      415.79,
+      454.45
     ],
     "NOK": [
-      6.88,
       6.88,
       6.88,
       7.55,
@@ -1015,62 +1014,63 @@
       7.49,
       7.49,
       7.45,
-      7.45
+      7.45,
+      7.69
     ]
   },
   "signals": {
     "NVDA": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=67.9",
-      "price": 119.22
+      "reason": "Prix sous MM10, RSI=69.5",
+      "price": 123.28
     },
     "MSFT": {
       "signal": "VENDRE",
       "reason": "Prix sous MM10, RSI=43.8",
-      "price": 422.28
+      "price": 422.29
     },
     "AAPL": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=47.8",
-      "price": 327.68
+      "reason": "Prix sous MM10, RSI=46.8",
+      "price": 326.57
     },
     "TSLA": {
       "signal": "ACHETER",
-      "reason": "Prix au-dessus MM10, RSI=62.0",
-      "price": 366.18
+      "reason": "Prix au-dessus MM10, RSI=61.1",
+      "price": 363.56
     },
     "AMZN": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=74.5",
-      "price": 250.87
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=73.6",
+      "price": 250.29
     },
     "GOOGL": {
-      "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=64.7",
-      "price": 262.57
+      "signal": "ATTENDRE",
+      "reason": "Pas de signal clair, RSI=66.3",
+      "price": 266.0
     },
     "LLY": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=62.1",
-      "price": 1347.48
+      "reason": "Prix sous MM10, RSI=58.0",
+      "price": 1331.11
     },
     "ASML": {
-      "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=69.4",
-      "price": 1271.99
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=73.1 correction probable",
+      "price": 1329.46
     },
     "AMD": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=68.1",
-      "price": 415.79
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=72.6 correction probable",
+      "price": 454.45
     },
     "NOK": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=73.6",
-      "price": 7.45
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=75.7 correction probable",
+      "price": 7.69
     }
   },
-  "last_update": "2026-12-16T18:43:23.995916+00:00",
+  "last_update": "2026-12-17T00:46:41.298845+00:00",
   "has_news_warning": true,
   "news_event": "CPI m/m"
 }
