@@ -498,7 +498,6 @@
       64306.0
     ],
     "NVDA": [
-      155.38,
       149.3,
       149.3,
       149.3,
@@ -547,10 +546,10 @@
       123.28,
       123.28,
       123.28,
+      137.77,
       137.77
     ],
     "MSFT": [
-      496.13,
       489.93,
       489.93,
       489.93,
@@ -599,10 +598,10 @@
       422.29,
       422.29,
       422.29,
+      439.2,
       439.2
     ],
     "AAPL": [
-      354.07,
       355.58,
       355.58,
       355.58,
@@ -651,10 +650,10 @@
       326.57,
       326.57,
       326.57,
+      328.73,
       328.73
     ],
     "TSLA": [
-      384.68,
       380.14,
       380.14,
       380.14,
@@ -703,10 +702,10 @@
       363.56,
       363.56,
       363.56,
+      376.03,
       376.03
     ],
     "AMZN": [
-      252.29,
       244.43,
       244.43,
       244.43,
@@ -755,10 +754,10 @@
       250.29,
       250.29,
       250.29,
+      259.43,
       259.43
     ],
     "GOOGL": [
-      279.05,
       279.05,
       273.1,
       273.1,
@@ -807,10 +806,10 @@
       266.0,
       266.0,
       266.0,
+      279.92,
       279.92
     ],
     "LLY": [
-      1407.59,
       1407.59,
       1392.27,
       1392.22,
@@ -859,10 +858,10 @@
       1331.11,
       1331.11,
       1331.11,
+      1325.0,
       1325.0
     ],
     "ASML": [
-      1336.06,
       1336.06,
       1303.08,
       1303.08,
@@ -911,10 +910,10 @@
       1329.46,
       1329.46,
       1329.46,
+      1396.2,
       1396.2
     ],
     "AMD": [
-      413.27,
       413.27,
       406.03,
       406.03,
@@ -963,10 +962,10 @@
       454.45,
       454.45,
       454.45,
+      507.18,
       507.18
     ],
     "NOK": [
-      7.33,
       7.33,
       7.295,
       7.3,
@@ -1015,28 +1014,29 @@
       7.69,
       7.69,
       7.69,
+      8.15,
       8.15
     ]
   },
   "signals": {
     "NVDA": {
       "signal": "ACHETER",
-      "reason": "Prix au-dessus MM10, RSI=65.0",
+      "reason": "Prix au-dessus MM10, RSI=66.5",
       "price": 137.77
     },
     "MSFT": {
       "signal": "ACHETER",
-      "reason": "Prix au-dessus MM10, RSI=46.7",
+      "reason": "Prix au-dessus MM10, RSI=57.3",
       "price": 439.2
     },
     "AAPL": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=36.6",
+      "reason": "Pas de signal clair, RSI=49.9",
       "price": 328.73
     },
     "TSLA": {
       "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=76.7 correction probable",
+      "reason": "RSI surachat RSI=79.5 correction probable",
       "price": 376.03
     },
     "AMZN": {
@@ -1045,18 +1045,18 @@
       "price": 259.43
     },
     "GOOGL": {
-      "signal": "ACHETER",
-      "reason": "Prix au-dessus MM10, RSI=68.0",
+      "signal": "ATTENDRE",
+      "reason": "Pas de signal clair, RSI=70.0",
       "price": 279.92
     },
     "LLY": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=58.5",
+      "reason": "Prix sous MM10, RSI=61.8",
       "price": 1325.0
     },
     "ASML": {
-      "signal": "ACHETER",
-      "reason": "Prix au-dessus MM10, RSI=69.9",
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=70.5 correction probable",
       "price": 1396.2
     },
     "AMD": {
@@ -1070,7 +1070,7 @@
       "price": 8.15
     }
   },
-  "last_update": "2026-12-17T23:25:39.745188+00:00",
+  "last_update": "2026-12-18T04:32:38.110695+00:00",
   "has_news_warning": true,
   "news_event": "CPI m/m"
 }
