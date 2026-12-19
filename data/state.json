@@ -504,7 +504,6 @@
       150.49,
       150.49,
       150.49,
-      150.49,
       152.55,
       156.67,
       151.72,
@@ -547,10 +546,10 @@
       141.22,
       141.22,
       141.22,
+      141.22,
       141.22
     ],
     "MSFT": [
-      492.85,
       492.85,
       492.85,
       492.85,
@@ -599,10 +598,10 @@
       452.15,
       452.15,
       452.15,
+      452.15,
       452.15
     ],
     "AAPL": [
-      358.54,
       358.54,
       358.54,
       358.54,
@@ -651,10 +650,10 @@
       337.76,
       337.76,
       337.76,
+      337.76,
       337.76
     ],
     "TSLA": [
-      400.0,
       400.0,
       400.0,
       400.0,
@@ -703,10 +702,10 @@
       393.33,
       393.33,
       393.33,
+      393.33,
       393.33
     ],
     "AMZN": [
-      254.12,
       254.12,
       254.12,
       254.12,
@@ -755,10 +754,10 @@
       264.38,
       264.38,
       264.38,
+      264.38,
       264.38
     ],
     "GOOGL": [
-      274.96,
       274.96,
       274.96,
       274.96,
@@ -807,10 +806,10 @@
       282.49,
       282.49,
       282.49,
+      282.49,
       282.49
     ],
     "LLY": [
-      1392.38,
       1392.38,
       1392.38,
       1392.38,
@@ -859,10 +858,10 @@
       1315.0,
       1315.0,
       1315.0,
+      1315.0,
       1315.0
     ],
     "ASML": [
-      1325.82,
       1325.82,
       1325.82,
       1325.82,
@@ -911,10 +910,10 @@
       1434.43,
       1434.43,
       1434.43,
+      1434.43,
       1434.43
     ],
     "AMD": [
-      424.54,
       424.54,
       424.54,
       424.54,
@@ -963,10 +962,10 @@
       512.84,
       512.84,
       512.84,
+      512.84,
       512.84
     ],
     "NOK": [
-      7.58,
       7.58,
       7.58,
       7.58,
@@ -1015,6 +1014,7 @@
       8.35,
       8.35,
       8.35,
+      8.35,
       8.35
     ]
   },
@@ -1031,7 +1031,7 @@
     },
     "AAPL": {
       "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=76.1 correction probable",
+      "reason": "RSI surachat RSI=94.6 correction probable",
       "price": 337.76
     },
     "TSLA": {
@@ -1041,7 +1041,7 @@
     },
     "AMZN": {
       "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=91.1 correction probable",
+      "reason": "RSI surachat RSI=98.1 correction probable",
       "price": 264.38
     },
     "GOOGL": {
@@ -1051,17 +1051,17 @@
     },
     "LLY": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=70.6",
+      "reason": "Pas de signal clair, RSI=82.9",
       "price": 1315.0
     },
     "ASML": {
       "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=88.3 correction probable",
+      "reason": "RSI surachat RSI=100.0 correction probable",
       "price": 1434.43
     },
     "AMD": {
-      "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=94.6 correction probable",
+      "signal": "ATTENDRE",
+      "reason": "Pas de signal clair, RSI=100.0",
       "price": 512.84
     },
     "NOK": {
@@ -1070,7 +1070,7 @@
       "price": 8.35
     }
   },
-  "last_update": "2026-12-19T20:05:02.781721+00:00",
+  "last_update": "2026-12-19T23:45:46.518077+00:00",
   "has_news_warning": true,
   "news_event": "CPI m/m"
 }
