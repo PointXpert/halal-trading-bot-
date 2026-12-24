@@ -502,7 +502,6 @@
       138.81,
       138.81,
       138.81,
-      138.81,
       130.87,
       130.87,
       129.86,
@@ -547,10 +546,10 @@
       134.93,
       134.93,
       134.93,
-      134.93
+      134.93,
+      140.81
     ],
     "MSFT": [
-      450.0,
       450.0,
       450.0,
       450.0,
@@ -599,10 +598,10 @@
       458.91,
       458.91,
       458.91,
-      458.91
+      458.91,
+      460.21
     ],
     "AAPL": [
-      345.87,
       345.87,
       345.87,
       345.87,
@@ -651,10 +650,10 @@
       341.54,
       341.54,
       341.54,
-      341.54
+      341.54,
+      342.43
     ],
     "TSLA": [
-      410.65,
       410.65,
       410.65,
       410.65,
@@ -703,10 +702,10 @@
       392.16,
       392.16,
       392.16,
-      392.16
+      392.16,
+      394.02
     ],
     "AMZN": [
-      254.52,
       254.52,
       254.52,
       254.52,
@@ -755,10 +754,10 @@
       272.83,
       272.83,
       272.83,
-      272.83
+      272.83,
+      273.24
     ],
     "GOOGL": [
-      285.39,
       285.39,
       285.39,
       285.39,
@@ -807,10 +806,10 @@
       289.92,
       289.92,
       289.92,
-      289.92
+      289.92,
+      289.42
     ],
     "LLY": [
-      1424.07,
       1424.07,
       1424.07,
       1424.07,
@@ -859,10 +858,10 @@
       1321.72,
       1321.72,
       1321.72,
-      1321.72
+      1321.72,
+      1329.23
     ],
     "ASML": [
-      1323.35,
       1323.35,
       1323.35,
       1323.35,
@@ -911,10 +910,10 @@
       1350.0,
       1350.0,
       1350.0,
-      1350.0
+      1350.0,
+      1365.01
     ],
     "AMD": [
-      451.14,
       451.14,
       451.14,
       451.14,
@@ -963,10 +962,10 @@
       475.64,
       475.64,
       475.64,
-      475.64
+      475.64,
+      487.62
     ],
     "NOK": [
-      7.92,
       7.92,
       7.92,
       7.92,
@@ -1015,62 +1014,63 @@
       8.16,
       8.16,
       8.16,
-      8.16
+      8.16,
+      8.29
     ]
   },
   "signals": {
     "NVDA": {
-      "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=80.7",
-      "price": 134.93
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=83.5 correction probable",
+      "price": 140.81
     },
     "MSFT": {
       "signal": "ATTENDRE",
       "reason": "Pas de signal clair, RSI=100.0",
-      "price": 458.91
+      "price": 460.21
     },
     "AAPL": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=98.0",
-      "price": 341.54
+      "reason": "Pas de signal clair, RSI=98.1",
+      "price": 342.43
     },
     "TSLA": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=96.5",
-      "price": 392.16
+      "reason": "Pas de signal clair, RSI=96.6",
+      "price": 394.02
     },
     "AMZN": {
       "signal": "REVERSAL BAISSIER",
       "reason": "RSI surachat RSI=100.0 correction probable",
-      "price": 272.83
+      "price": 273.24
     },
     "GOOGL": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=99.2",
-      "price": 289.92
+      "reason": "Pas de signal clair, RSI=97.6",
+      "price": 289.42
     },
     "LLY": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=96.9",
-      "price": 1321.72
+      "signal": "REVERSAL BAISSIER",
+      "reason": "RSI surachat RSI=97.8 correction probable",
+      "price": 1329.23
     },
     "ASML": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=73.9",
-      "price": 1350.0
+      "reason": "Prix sous MM10, RSI=75.1",
+      "price": 1365.01
     },
     "AMD": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=78.5",
-      "price": 475.64
+      "reason": "Prix sous MM10, RSI=79.9",
+      "price": 487.62
     },
     "NOK": {
-      "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=84.9",
-      "price": 8.16
+      "signal": "ATTENDRE",
+      "reason": "Pas de signal clair, RSI=86.2",
+      "price": 8.29
     }
   },
-  "last_update": "2026-12-23T19:49:33.148944+00:00",
+  "last_update": "2026-12-24T00:00:16.479218+00:00",
   "has_news_warning": true,
   "news_event": "BOJ Core CPI y/y"
 }
