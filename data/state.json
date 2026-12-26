@@ -1018,59 +1018,8 @@
       8.28
     ]
   },
-  "signals": {
-    "NVDA": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=82.7",
-      "price": 141.83
-    },
-    "MSFT": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=100.0",
-      "price": 466.63
-    },
-    "AAPL": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=97.7",
-      "price": 345.67
-    },
-    "TSLA": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=99.0",
-      "price": 393.52
-    },
-    "AMZN": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=100.0",
-      "price": 274.21
-    },
-    "GOOGL": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=97.7",
-      "price": 292.91
-    },
-    "LLY": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=100.0",
-      "price": 1349.81
-    },
-    "ASML": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=75.5",
-      "price": 1344.54
-    },
-    "AMD": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=78.3",
-      "price": 481.1
-    },
-    "NOK": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=82.9",
-      "price": 8.28
-    }
-  },
-  "last_update": "2026-12-26T16:04:22.336008+00:00",
+  "signals": {},
+  "last_update": "2026-12-26T20:40:01.955223+00:00",
   "has_news_warning": true,
   "news_event": "BOJ Core CPI y/y"
 }
