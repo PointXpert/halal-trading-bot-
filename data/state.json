@@ -501,7 +501,6 @@
       123.28,
       123.28,
       123.28,
-      123.28,
       137.77,
       137.77,
       137.77,
@@ -547,12 +546,12 @@
       141.83,
       141.85,
       141.85,
-      141.85
+      141.85,
+      140.11
     ],
     "MSFT": [
       422.29,
       422.29,
-      422.29,
       439.2,
       439.2,
       439.2,
@@ -599,12 +598,12 @@
       466.63,
       463.73,
       463.73,
-      463.73
+      463.73,
+      461.84
     ],
     "AAPL": [
       326.57,
       326.57,
-      326.57,
       328.73,
       328.73,
       328.73,
@@ -651,12 +650,12 @@
       345.67,
       343.76,
       343.76,
-      343.76
+      343.76,
+      343.4
     ],
     "TSLA": [
       363.56,
       363.56,
-      363.56,
       376.03,
       376.03,
       376.03,
@@ -703,12 +702,12 @@
       393.52,
       385.83,
       385.83,
-      385.83
+      385.83,
+      384.24
     ],
     "AMZN": [
       250.29,
       250.29,
-      250.29,
       259.43,
       259.43,
       259.43,
@@ -755,12 +754,12 @@
       274.21,
       274.04,
       274.04,
-      274.04
+      274.04,
+      273.99
     ],
     "GOOGL": [
       266.0,
       266.0,
-      266.0,
       279.92,
       279.92,
       279.92,
@@ -807,12 +806,12 @@
       292.91,
       290.16,
       290.16,
-      290.16
+      290.16,
+      285.55
     ],
     "LLY": [
       1331.11,
       1331.11,
-      1331.11,
       1325.0,
       1325.0,
       1325.0,
@@ -859,12 +858,12 @@
       1349.81,
       1346.24,
       1346.24,
-      1346.24
+      1346.24,
+      1350.39
     ],
     "ASML": [
       1329.46,
       1329.46,
-      1329.46,
       1396.2,
       1396.2,
       1396.2,
@@ -911,12 +910,12 @@
       1344.54,
       1402.11,
       1402.11,
-      1402.11
+      1402.11,
+      1375.28
     ],
     "AMD": [
       454.45,
       454.45,
-      454.45,
       507.18,
       507.18,
       507.18,
@@ -963,13 +962,13 @@
       481.1,
       484.13,
       484.13,
-      484.13
+      484.13,
+      476.95
     ],
     "NOK": [
       7.69,
       7.69,
       7.69,
-      7.69,
       8.15,
       8.15,
       8.15,
@@ -1015,62 +1014,63 @@
       8.28,
       8.23,
       8.23,
-      8.23
+      8.23,
+      8.24
     ]
   },
   "signals": {
     "NVDA": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=100.0",
-      "price": 141.85
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=93.5",
+      "price": 140.11
     },
     "MSFT": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=93.9",
-      "price": 463.73
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=90.3",
+      "price": 461.84
     },
     "AAPL": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=91.1",
-      "price": 343.76
+      "reason": "Pas de signal clair, RSI=89.6",
+      "price": 343.4
     },
     "TSLA": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=80.7",
-      "price": 385.83
+      "reason": "Prix sous MM10, RSI=77.7",
+      "price": 384.24
     },
     "AMZN": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=99.3",
-      "price": 274.04
+      "reason": "Pas de signal clair, RSI=99.1",
+      "price": 273.99
     },
     "GOOGL": {
       "signal": "VENDRE",
-      "reason": "Prix sous MM10, RSI=91.0",
-      "price": 290.16
+      "reason": "Prix sous MM10, RSI=79.0",
+      "price": 285.55
     },
     "LLY": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=90.8",
-      "price": 1346.24
+      "reason": "Pas de signal clair, RSI=91.7",
+      "price": 1350.39
     },
     "ASML": {
       "signal": "REVERSAL BAISSIER",
-      "reason": "RSI surachat RSI=100.0 correction probable",
-      "price": 1402.11
+      "reason": "RSI surachat RSI=86.9 correction probable",
+      "price": 1375.28
     },
     "AMD": {
-      "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=100.0",
-      "price": 484.13
+      "signal": "VENDRE",
+      "reason": "Prix sous MM10, RSI=91.1",
+      "price": 476.95
     },
     "NOK": {
       "signal": "ATTENDRE",
-      "reason": "Pas de signal clair, RSI=95.5",
-      "price": 8.23
+      "reason": "Pas de signal clair, RSI=94.3",
+      "price": 8.24
     }
   },
-  "last_update": "2026-12-29T16:20:25.032039+00:00",
+  "last_update": "2026-12-29T22:36:02.100485+00:00",
   "has_news_warning": true,
   "news_event": "Spanish Flash CPI y/y"
 }
